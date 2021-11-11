@@ -20,3 +20,7 @@ for i, f in enumerate(files):
 
 This sorts the images. Then:  
 `ffmpeg -r 5 -intra -qscale 1 -i %03d.bmp out4.mp4`
+
+Without any further options, ffmpeg's image2 demuxer will look for a sequence starting with 0. It'll also check around this index, with a default range of 5 (that's why it'll complain about no index in the range 0–4). Per the documentation, you have to set the start number if you want to start at an arbitrary index, like 837.
+
+`ffmpeg -start_number 837 -i '%3d_1.png' -c:v libx264 out.mp4`
