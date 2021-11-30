@@ -10,11 +10,11 @@ If you use `find /path/to/files -name '*.csv' | cpio -pdm /target` it will find 
 
 ***
 ### Move all files one directory up.
-[Use the find tool with "execdir" and mv.](https://stackoverflow.com/questions/19880246/move-only-files-recursively-from-multiple-directories-into-one-directory-with-mv)
+[Use the find tool with "execdir" and mv.](https://stackoverflow.com/questions/19880246/move-only-files-recursively-from-multiple-directories-into-one-directory-with-mv)  
 `find . -wholename '*/bronchial_parameters/*' -execdir mv {} .. \;`
 
 
 ***
-### Copy all files with extension to another folder.
+### Copy all files with extension to another folder.  
 [Use the find tool with "exec" and cp.](https://stackoverflow.com/a/15617049)
 `find . -name '*.csv' -exec cp {} /path/to/new/dir \;`
