@@ -18,3 +18,7 @@ If you use `find /path/to/files -name '*.csv' | cpio -pdm /target` it will find 
 ### Copy all files with extension to another folder.  
 [Use the find tool with "exec" and cp.](https://stackoverflow.com/a/15617049)  
 `find . -name '*.csv' -exec cp {} /path/to/new/dir \;`
+
+***
+### Multithread find operation
+[Use xargs](https://unix.stackexchange.com/questions/538631/multi-threaded-find-exec
