@@ -9,7 +9,7 @@ This will find all .csv files in the current directory and below and copy them t
 If you use `find /path/to/files -name '*.csv' | cpio -pdm /target` it will find all of the file in /path/to/files and below and copy them to /target/path/to/files and below.  
 
 ***
-### Move all files one directory up.
+### Move all files one directory up.  
 [Use the find tool with "execdir" and mv.](https://stackoverflow.com/questions/19880246/move-only-files-recursively-from-multiple-directories-into-one-directory-with-mv)  
 `find . -wholename '*/bronchial_parameters/*' -execdir mv {} .. \;`
 
