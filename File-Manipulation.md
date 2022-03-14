@@ -21,4 +21,5 @@ If you use `find /path/to/files -name '*.csv' | cpio -pdm /target` it will find 
 
 ***
 ### Multithread find operation
-[Use xargs](https://unix.stackexchange.com/questions/538631/multi-threaded-find-exec
+[Use xargs](https://unix.stackexchange.com/questions/538631/multi-threaded-find-exec)
+`find . -type f -print0|xargs -0 -P 16 -I % admesh % -b %`
