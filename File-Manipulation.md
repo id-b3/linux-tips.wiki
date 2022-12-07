@@ -23,3 +23,8 @@ If you use `find /path/to/files -name '*.csv' | cpio -pdm /target` it will find 
 ### Multithread find operation
 [Use xargs](https://unix.stackexchange.com/questions/538631/multi-threaded-find-exec)  
 `find . -type f -print0|xargs -0 -P 16 -I % admesh % -b %`
+
+***
+### Extract single file from tar into a given directory
+[Use tar with wildcards](https://www.cyberciti.biz/faq/linux-unix-extracting-specific-files/)
+`tar -zxvf [tar_file] --directory [destination] --wildcards "[file_to_extract]"`
