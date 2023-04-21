@@ -7,6 +7,6 @@ Choose a category:
 - [[File manipulation|File Manipulation]]
 - [[Terminal|Terminal]]
 - Networking
-- Python
+- [[Python]]
 - Docker
 - Linux OS
